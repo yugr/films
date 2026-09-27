@@ -82,6 +82,7 @@
 # Animations and kid movies
 
 * A Christmas Carol (2009)
+* A Minecraft Movie
 * Akira (18+)
 * Aunt Martha (Тётя Марта, show, 18+)
 * Avatar: The Last Airbender (show)

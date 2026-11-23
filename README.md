@@ -91,6 +91,7 @@
 * Enchanted
 * Inkheart
 * Inside Out
+* Joseph: King of Dreams
 * Le Petit Prince
 * Kubo and the Two Strings
 * Metamorphosis (Метаморфоза, 1978)
@@ -105,6 +106,7 @@
 * The Indian in the Cupboard
 * The Lion King
 * The Mitten (Варежка, 1967)
+* The Prince of Egypt
 * The Rocketeer
 * The Secret of Kells
 * The Sixth Sense (12+)

@@ -54,6 +54,7 @@
 * 8 Mile
 * American Beauty
 * Barry Lyndon
+* Burnt
 * Cast Away
 * Cinderella Man
 * Hide Away (2011)

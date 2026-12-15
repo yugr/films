@@ -93,6 +93,7 @@
 * Inkheart
 * Inside Out
 * Joseph: King of Dreams
+* Last Action Hero (13+)
 * Le Petit Prince
 * Kubo and the Two Strings
 * Metamorphosis (Метаморфоза, 1978)
